@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>My Account</title>
+
+<link rel="stylesheet" href="../css/myaccount.css">
+<script defer src="../js/myaccount.js"></script>
+
+</head>
+<body>
+
+<a href="dashboard.html" class="back">
+⬅ Dashboard
+</a>
+
+<div class="card">
+
+<h1>My Account</h1>
+
+<img id="photoPreview">
+
+<input type="file" id="photo" accept="image/*">
+
+<input id="name" disabled placeholder="Name">
+<input id="age" disabled placeholder="Age">
+<input id="address" disabled placeholder="Address">
+<input id="email" disabled placeholder="Email">
+<input id="phone" disabled placeholder="Phone">
+<input id="college" disabled placeholder="College">
+<input id="teach" disabled placeholder="Skills Teach">
+<input id="learn" disabled placeholder="Skills Learn">
+<input id="level" disabled placeholder="Level">
+<input id="goals" disabled placeholder="Goals">
+
+<input id="userid" disabled placeholder="User ID">
+<input id="password" disabled placeholder="Password">
+
+<div class="buttons">
+
+<button type="button" onclick="enableEdit()">
+Edit Profile
+</button>
+
+<button type="button" onclick="saveProfile()">
+Save Changes
+</button>
+
+<button type="button" onclick="requestUserIdChange()">
+Request UserID Change
+</button>
+
+<button type="button" onclick="requestPasswordChange()">
+Request Password Change
+</button>
+
+</div>
+
+<p id="msg"></p>
+
+</div>
+
+</body>
+</html>

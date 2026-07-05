@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Explore Skills</title>
+
+<link rel="stylesheet" href="../css/matchmaking.css">
+<script defer src="../js/matchmaking.js"></script>
+
+</head>
+<body>
+
+<a href="dashboard.html" class="back">⬅ Dashboard</a>
+
+<div class="container">
+
+<h1>Explore Skills</h1>
+
+<div class="search-box">
+
+<input
+type="text"
+id="skillSearch"
+placeholder="Search Skill (Java, Python, HTML...)"
+>
+
+<select id="searchType">
+
+<option value="teach">
+Users Teaching Skill
+</option>
+
+<option value="learn">
+Users Learning Skill
+</option>
+
+</select>
+
+<button onclick="searchSkill()">
+Search
+</button>
+
+</div>
+
+<div id="matchCards" class="cards"></div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,129 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+}
+
+body{
+background:linear-gradient(135deg,#050510,#150028);
+color:white;
+min-height:100vh;
+padding:30px;
+}
+
+/* DASHBOARD */
+
+.dashboard{
+max-width:1400px;
+margin:auto;
+}
+
+/* PROFILE */
+
+.profile-card{
+text-align:center;
+padding:30px;
+background:rgba(255,255,255,.08);
+backdrop-filter:blur(18px);
+border-radius:25px;
+box-shadow:0 0 30px cyan;
+margin-bottom:30px;
+}
+
+.profile-card img{
+width:150px;
+height:150px;
+border-radius:50%;
+margin-bottom:20px;
+box-shadow:0 0 25px magenta;
+object-fit:cover;
+}
+
+/* STATS */
+
+.stats{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:25px;
+}
+
+.glass{
+padding:25px;
+border-radius:20px;
+background:rgba(255,255,255,.07);
+backdrop-filter:blur(16px);
+box-shadow:0 0 20px cyan;
+text-align:center;
+}
+
+/* PROGRESS CIRCLE */
+
+.circle{
+width:180px;
+height:180px;
+margin:auto;
+border-radius:50%;
+background:conic-gradient(cyan 0deg,magenta 0deg,#222 0deg);
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+.inner-circle{
+width:130px;
+height:130px;
+border-radius:50%;
+background:#111;
+display:flex;
+justify-content:center;
+align-items:center;
+font-size:28px;
+}
+
+/* ACTION BUTTONS */
+
+.actions{
+margin-top:30px;
+display:flex;
+justify-content:center;
+gap:20px;
+flex-wrap:wrap;
+}
+
+.actions a,
+.actions button{
+padding:15px 35px;
+border:none;
+border-radius:25px;
+background:linear-gradient(90deg,cyan,magenta);
+color:white;
+cursor:pointer;
+text-decoration:none;
+display:inline-block;
+font-size:18px;
+transition:.35s;
+box-shadow:0 0 20px cyan;
+}
+
+.actions a:hover,
+.actions button:hover{
+transform:scale(1.08);
+box-shadow:0 0 35px magenta;
+}
+
+/* BACK */
+
+.back{
+position:absolute;
+top:20px;
+left:20px;
+color:white;
+text-decoration:none;
+font-size:20px;
+transition:.3s;
+}
+
+.back:hover{
+text-shadow:0 0 20px cyan;
+}

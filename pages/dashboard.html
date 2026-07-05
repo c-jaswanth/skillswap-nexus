@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Dashboard</title>
+<link rel="stylesheet" href="../css/dashboard.css">
+<script defer src="../js/dashboard.js"></script>
+</head>
+<body>
+
+<a href="../index.html" class="back">⬅ Back</a>
+
+<div class="dashboard">
+
+<div class="profile-card">
+
+<img id="photo" src="../assets/default.png">
+
+<h2 id="name"></h2>
+<p id="userid"></p>
+<p id="college"></p>
+<p id="connCount"></p>
+
+<button id="editBtn">Edit Profile</button>
+
+</div>
+
+<div class="glass">
+<h3>Connections Center</h3>
+
+<button onclick="goRequests()">
+Connection Requests
+</button>
+
+<button onclick="goConnections()">
+My Connections
+</button>
+
+</div>
+<div class="stats">
+
+<div class="glass">
+<h3>Skills Teaching</h3>
+<p id="teach"></p>
+</div>
+
+<div class="glass">
+<h3>Skills Learning</h3>
+<p id="learn"></p>
+</div>
+
+<div class="glass">
+<h3>XP</h3>
+<p id="xp"></p>
+</div>
+
+<div class="glass">
+<h3>Badges</h3>
+<p id="badges"></p>
+</div>
+
+<div class="glass">
+<h3>Progress</h3>
+<div class="circle">
+<div class="inner-circle" id="progressNum"></div>
+</div>
+</div>
+
+<div class="glass">
+<h3>Streak</h3>
+<p id="streak"></p>
+</div>
+
+</div>
+
+<div class="actions">
+
+<button onclick="goProgress()">Track Progress</button>
+
+<button onclick="goCertificate()">Certificates</button>
+
+<a href="myaccount.html">My Account</a>
+
+<button onclick="logout()">Logout</button>
+
+<button onclick="goLeaderboard()">
+Leaderboard
+</button>
+
+<button onclick="goSchedule()">
+Schedule Session
+</button>
+<button onclick="goNotifications()">
+Notifications
+</button>
+</div>
+
+</div>
+
+<div id="achievementPopup"
+style="
+position:fixed;
+top:30px;
+right:30px;
+background:black;
+border:3px solid cyan;
+padding:25px;
+border-radius:20px;
+display:none;
+box-shadow:0 0 30px cyan;
+z-index:9999;
+">
+
+<h2 id="achievementText"></h2>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>SkillSwap Account</title>
+
+<link rel="stylesheet" href="../css/account.css">
+<script defer src="../js/account.js"></script>
+
+</head>
+<body>
+
+<a href="../index.html" class="back">⬅ Back</a>
+
+<!-- LOGIN BOX -->
+
+<div class="card" id="loginBox">
+
+<h1>Login</h1>
+
+<input id="loginId" placeholder="User ID">
+
+<div class="password-box">
+<input id="loginPass" type="password" placeholder="Password">
+<span id="loginEye" onclick="toggleLoginPass()">👁️</span>
+</div>
+
+<p id="loginMsg"></p>
+
+<button onclick="loginUser()">
+Login
+</button>
+
+<h2>Create Account</h2>
+
+<button onclick="showAccountForm()">
+Create New Account
+</button>
+
+</div>
+
+<!-- CREATE ACCOUNT BOX -->
+
+<div class="card" id="accountBox" style="display:none;">
+
+<h1>Create Account</h1>
+
+<img id="photoPreview" src="../assets/default.png">
+
+<input type="file" id="photo">
+
+<input id="name" placeholder="Full Name">
+
+<input id="age" type="number" placeholder="Age">
+
+<input id="address" placeholder="Address">
+
+<input id="email" type="email" placeholder="Email">
+
+<input id="phone" type="tel" placeholder="Phone Number">
+
+<input id="college" placeholder="College / School">
+
+<input id="teach" placeholder="Skills You Teach">
+
+<input id="learn" placeholder="Skills You Want To Learn">
+
+<input id="level" placeholder="Experience Level">
+
+<input id="goals" placeholder="Learning Goals">
+
+<input id="userid" placeholder="Unique User ID">
+
+<div class="password-box">
+<input id="password" type="password" placeholder="Create Password">
+<span id="togglePass" onclick="toggleCreatePass()">👁️</span>
+</div>
+
+<p id="strength"></p>
+
+<p id="msg"></p>
+
+<button onclick="saveProfile()">
+Create Account
+</button>
+
+</div>
+
+</body>
+</html>

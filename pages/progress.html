@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Progress</title>
+
+<link rel="stylesheet" href="../css/dashboard.css">
+
+<script defer src="../js/progress.js"></script>
+
+</head>
+
+<body>
+
+<a href="dashboard.html" class="back">
+⬅ Dashboard
+</a>
+
+<div class="dashboard">
+
+<h1>My Learning Progress</h1>
+
+<div class="glass">
+
+<h2>Progress</h2>
+
+<div class="circle">
+
+<div
+class="inner-circle"
+id="progressPercent">
+
+0%
+
+</div>
+
+</div>
+
+</div>
+
+<div class="glass">
+
+<h2>Hours Learned</h2>
+
+<p id="hours">0 hrs</p>
+
+</div>
+
+<div class="glass">
+
+<h2>Sessions Completed</h2>
+
+<p id="logs">0 Sessions</p>
+
+</div>
+
+<div class="glass">
+
+<h2>Feedback</h2>
+
+<p id="feedback">Keep Learning</p>
+
+</div>
+
+<div class="glass">
+
+<h2>Milestone</h2>
+
+<p id="milestone">🚀 Keep Going</p>
+
+</div>
+
+<div class="glass">
+
+<h2>Update Progress</h2>
+
+<input
+id="addProgress"
+type="number"
+placeholder="Progress %">
+
+<input
+id="addHours"
+type="number"
+placeholder="Hours Learned">
+
+<button
+onclick="updateProgress()">
+
+Update Progress
+
+</button>
+
+</div>
+
+</div>
+
+</body>
+
+</html>

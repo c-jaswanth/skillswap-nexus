@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Teach Skills</title>
+
+<link rel="stylesheet"
+href="../css/skills.css">
+
+<script defer
+src="../js/teach.js"></script>
+
+<style>
+
+.formBox{
+
+max-width:700px;
+margin:auto;
+
+}
+
+.input{
+
+width:100%;
+padding:16px;
+margin:15px 0;
+border:none;
+border-radius:20px;
+background:#111;
+color:white;
+font-size:18px;
+
+}
+
+.card{
+
+padding:25px;
+margin:25px 0;
+
+border:2px solid cyan;
+
+border-radius:25px;
+
+background:rgba(255,255,255,.05);
+
+box-shadow:0 0 20px cyan;
+
+text-align:center;
+
+}
+
+.card img{
+
+width:100px;
+height:100px;
+
+border-radius:50%;
+
+object-fit:cover;
+
+border:3px solid magenta;
+
+margin-bottom:20px;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<a href="../index.html"
+class="back">
+
+⬅ Back
+
+</a>
+
+<div class="container formBox">
+
+<h1>Teach A Skill</h1>
+
+<input
+type="text"
+id="skill"
+
+class="input"
+
+placeholder="Skill Name">
+
+<input
+type="text"
+id="level"
+
+class="input"
+
+placeholder="Level (Beginner/Advanced)">
+
+<input
+type="text"
+id="duration"
+
+class="input"
+
+placeholder="Duration (Example: 1 Hour)">
+
+<input
+type="text"
+id="timing"
+
+class="input"
+
+placeholder="Available Timing">
+
+<textarea
+id="description"
+
+class="input"
+
+placeholder="Describe your class"
+
+style="height:150px;"></textarea>
+
+<button onclick="postSkill()">
+
+🚀 Post Teaching Session
+
+</button>
+
+<p id="msg"></p>
+
+<h2 style="margin-top:60px;">
+
+Your Teaching Sessions
+
+</h2>
+
+<div id="posts"></div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>
+
+Connect | SkillSwap Nexus
+
+</title>
+
+<link rel="stylesheet"
+href="../css/connect.css">
+
+<link rel="preconnect"
+href="https://fonts.googleapis.com">
+
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap"
+rel="stylesheet">
+
+
+
+<script defer src="../js/connect.js"></script>
+
+</head>
+
+<body>
+
+<!-- Cursor -->
+
+<div class="cursorGlow"></div>
+
+<!-- Background Particles -->
+
+<div class="particles"></div>
+
+<!-- ================= NAVBAR ================= -->
+
+<nav>
+
+<h1 class="logo">
+
+SkillSwap Nexus
+
+</h1>
+
+<div class="navLinks">
+
+<a href="../index.html">
+
+Home
+
+</a>
+
+<a href="learn.html">
+
+Learn
+
+</a>
+
+<a href="teach.html">
+
+Teach
+
+</a>
+
+<a class="active"
+href="connect.html">
+
+Connect
+
+</a>
+
+<a href="about.html">
+
+About
+
+</a>
+
+<a href="account.html">
+
+Profile
+
+</a>
+
+</div>
+
+</nav>
+
+<!-- ================= HERO ================= -->
+
+<section class="hero">
+
+<h1>
+Community Members
+</h1>
+
+<p>
+Browse all registered SkillSwap Nexus users and send connection requests.
+</p>
+
+</section>
+
+<!-- ================= FILTERS ================= -->
+
+<section class="filters">
+
+<button class="filter active">
+
+All
+
+</button>
+
+<button class="filter">
+
+Mentors
+
+</button>
+
+<button class="filter">
+
+Learners
+
+</button>
+
+<button class="filter">
+
+Programming
+
+</button>
+
+<button class="filter">
+
+AI
+
+</button>
+
+<button class="filter">
+
+Cyber Security
+
+</button>
+
+<button class="filter">
+
+UI/UX
+
+</button>
+
+<button class="filter">
+
+Cloud
+
+</button>
+
+</section>
+
+<!-- ================= COMMUNITY STATS ================= -->
+
+<section class="stats">
+
+<div class="statCard">
+
+<h1 id="members">
+
+0
+
+</h1>
+
+<p>
+
+Members
+
+</p>
+
+</div>
+
+<div class="statCard">
+
+<h1 id="teachers">
+
+0
+
+</h1>
+
+<p>
+
+Mentors
+
+</p>
+
+</div>
+
+<div class="statCard">
+
+<h1 id="connections">
+
+0
+
+</h1>
+
+<p>
+
+Connections
+
+</p>
+
+</div>
+
+<div class="statCard">
+
+<h1 id="skills">
+
+0
+
+</h1>
+
+<p>
+
+Skills
+
+</p>
+
+</div>
+
+</section>
+
+<!-- ================= PROFILE GRID ================= -->
+
+<section class="profiles">
+
+<h1>
+
+Featured Members
+
+</h1>
+
+<div
+id="profileContainer"
+class="profileGrid">
+
+<!-- JS will generate cards -->
+
+</div>
+
+</section>
+<!-- ================= PROFILE MODAL ================= -->
+
+<div class="profileModal" id="profileModal">
+
+<div class="modalContent">
+
+<span id="closeModal">
+
+&times;
+
+</span>
+
+<div class="modalHeader">
+
+<img
+id="modalImage"
+src="../assets/default.png"
+alt="Profile">
+
+<div>
+
+<h2 id="modalName">
+
+Member Name
+
+</h2>
+
+<p id="modalRole">
+
+Mentor
+
+</p>
+
+</div>
+
+</div>
+
+<div class="modalBody">
+
+<div class="modalSection">
+
+<h3>
+
+🎓 Teaching Skills
+
+</h3>
+
+<div id="teachSkills"
+class="skillList">
+
+</div>
+
+</div>
+
+<div class="modalSection">
+
+<h3>
+
+📚 Learning Skills
+
+</h3>
+
+<div id="learnSkills"
+class="skillList">
+
+</div>
+
+</div>
+
+<div class="modalSection">
+
+<h3>
+
+⭐ Experience
+
+</h3>
+
+<p id="modalExperience">
+
+3 Years
+
+</p>
+
+</div>
+
+<div class="modalSection">
+
+<h3>
+
+🌍 About
+
+</h3>
+
+<p id="modalAbout">
+
+Passionate about helping students
+learn modern technologies.
+
+</p>
+
+</div>
+
+</div>
+
+<div class="modalButtons">
+
+<button
+id="modalConnectBtn"
+class="connectBtn">
+
+🤝 Connect
+
+</button>
+
+<button
+id="modalMessageBtn"
+class="messageBtn">
+
+💬 Message
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- ================= TRENDING SKILLS ================= -->
+
+<section class="trending">
+
+<h1>
+
+Trending Skills
+
+</h1>
+
+<div class="trendGrid">
+
+<div class="trendCard">
+
+🚀 AI
+
+</div>
+
+<div class="trendCard">
+
+💻 Web Development
+
+</div>
+
+<div class="trendCard">
+
+📱 App Development
+
+</div>
+
+<div class="trendCard">
+
+🎨 UI / UX
+
+</div>
+
+<div class="trendCard">
+
+🔒 Cyber Security
+
+</div>
+
+<div class="trendCard">
+
+☁ Cloud Computing
+
+</div>
+
+<div class="trendCard">
+
+🐍 Python
+
+</div>
+
+<div class="trendCard">
+
+📊 Data Science
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= WHY CONNECT ================= -->
+
+<section class="whyConnect">
+
+<h1>
+
+Why Connect?
+
+</h1>
+
+<div class="whyGrid">
+
+<div class="whyCard">
+
+<h2>
+
+🌎 Meet New People
+
+</h2>
+
+<p>
+
+Connect with learners and mentors
+from different backgrounds.
+
+</p>
+
+</div>
+
+<div class="whyCard">
+
+<h2>
+
+🎯 Learn Faster
+
+</h2>
+
+<p>
+
+Find the perfect mentor for
+your learning journey.
+
+</p>
+
+</div>
+
+<div class="whyCard">
+
+<h2>
+
+🤝 Build Your Network
+
+</h2>
+
+<p>
+
+Create meaningful connections
+with future teammates.
+
+</p>
+
+</div>
+
+<div class="whyCard">
+
+<h2>
+
+🏆 Grow Together
+
+</h2>
+
+<p>
+
+Teach your skills while learning
+new technologies.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+<h2>
+
+SkillSwap Nexus
+
+</h2>
+
+<p>
+
+Connect • Learn • Teach • Grow
+
+</p>
+
+<p>
+
+© 2026 SkillSwap Nexus
+
+</p>
+
+</footer>
+
+</body>
+
+</html>

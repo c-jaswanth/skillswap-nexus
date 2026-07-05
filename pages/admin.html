@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Admin Dashboard</title>
+<link rel="stylesheet" href="../css/admin.css">
+<script defer src="../js/admin.js"></script>
+</head>
+<body>
+
+<a href="../index.html" class="back">⬅ Back</a>
+
+<div class="container">
+
+<h1>Admin Dashboard</h1>
+
+<div id="loginBox" class="login-box">
+<input type="password" id="adminPass" placeholder="Enter Admin Password">
+<button onclick="loginAdmin()">Login</button>
+</div>
+
+<div id="dashboard" style="display:none;">
+
+<h2>Registered Users</h2>
+
+<table>
+<thead>
+<tr>
+<th>UserID</th>
+<th>Name</th>
+<th>Email</th>
+<th>Phone</th>
+<th>College</th>
+<th>Actions</th>
+</tr>
+</thead>
+
+<tbody id="usersTable"></tbody>
+
+</table>
+
+<h2 style="margin-top:40px;">Change Requests</h2>
+
+<table>
+<thead>
+<tr>
+<th>User</th>
+<th>Request</th>
+<th>Approve</th>
+<th>Reject</th>
+</tr>
+</thead>
+
+<tbody id="requestsTable"></tbody>
+
+</table>
+
+</div>
+
+</div>
+
+</body>
+</html>

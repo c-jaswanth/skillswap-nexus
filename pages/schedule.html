@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Schedule Session</title>
+
+<link
+rel="stylesheet"
+href="../css/dashboard.css">
+
+<script src="../js/notificationHelper.js"></script>
+
+<script
+defer
+src="../js/schedule.js"></script>
+
+</head>
+
+<body>
+
+<a href="connections.html" class="back">
+
+⬅ Connections
+
+</a>
+
+<div class="dashboard">
+
+<h1>Book a Learning Session</h1>
+
+<div class="glass">
+
+<h2>Select Partner</h2>
+
+<select id="partner">
+
+<option>Loading...</option>
+
+</select>
+
+</div>
+
+<div class="glass">
+
+<h2>Date</h2>
+
+<input
+type="date"
+id="date">
+
+</div>
+
+<div class="glass">
+
+<h2>Time</h2>
+
+<input
+type="time"
+id="time">
+
+</div>
+
+<div class="glass">
+
+<h2>Topic</h2>
+
+<input
+type="text"
+id="topic"
+placeholder="Enter Session Topic">
+
+</div>
+
+<button onclick="bookSession()">
+
+📅 Book Session
+
+</button>
+
+<h2 style="margin-top:40px;">
+
+Upcoming Sessions
+
+</h2>
+
+<div id="sessionsBox">
+
+</div>
+
+</div>
+
+</body>
+
+</html>

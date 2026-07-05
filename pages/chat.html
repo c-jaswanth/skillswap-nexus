@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Chat</title>
+
+<link rel="stylesheet" href="../css/dashboard.css">
+
+<script src="https://unpkg.com/peerjs@1.5.2/dist/peerjs.min.js"></script>
+
+<script defer src="../js/chat.js"></script>
+
+</head>
+<body>
+
+<a href="connections.html" class="back">
+⬅ Connections
+</a>
+
+<div class="dashboard">
+
+<h1 id="chatUser"></h1>
+
+<div style="
+display:flex;
+gap:20px;
+margin-bottom:20px;
+position:relative;
+">
+
+<video id="myVideo"
+autoplay muted
+style="
+width:50%;
+height:400px;
+background:black;
+border-radius:25px;
+object-fit:cover;
+"></video>
+
+<video id="userVideo"
+autoplay
+style="
+width:50%;
+height:400px;
+background:black;
+border-radius:25px;
+object-fit:cover;
+"></video>
+
+<button id="endBtn"
+onclick="endCall()"
+style="
+display:none;
+position:absolute;
+top:20px;
+right:20px;
+padding:15px 25px;
+border:none;
+border-radius:50px;
+background:red;
+color:white;
+font-weight:bold;
+cursor:pointer;
+z-index:1000;
+">
+
+❌ End Call
+
+</button>
+
+</div>
+
+<div style="
+display:flex;
+gap:20px;
+justify-content:center;
+margin-bottom:20px;
+">
+
+<button onclick="startVideoCall()">
+📹 Start Video Call
+</button>
+
+<button onclick="answerCall()">
+📞 Answer Call
+</button>
+
+</div>
+
+<div id="chatBox" style="
+height:300px;
+overflow-y:auto;
+padding:20px;
+background:rgba(255,255,255,.06);
+border-radius:20px;
+margin:20px 0;
+"></div>
+
+<input
+id="msg"
+placeholder="Type message..."
+style="width:80%;padding:15px;">
+
+<button onclick="sendMsg()">
+Send
+</button>
+
+</div>
+
+</body>
+</html>

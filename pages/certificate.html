@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>SkillSwap Certificate</title>
+
+<link
+rel="stylesheet"
+href="../css/dashboard.css">
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+<script defer src="../js/certificate.js"></script>
+
+<style>
+
+.certificate{
+
+width:900px;
+max-width:95%;
+
+margin:50px auto;
+
+padding:50px;
+
+background:black;
+
+border:8px solid cyan;
+
+border-radius:25px;
+
+text-align:center;
+
+box-shadow:0 0 40px cyan;
+
+}
+
+.certificate h1{
+
+font-size:60px;
+
+color:cyan;
+
+margin-bottom:30px;
+
+}
+
+.certificate h2{
+
+font-size:38px;
+
+margin:20px 0;
+
+}
+
+.certificate p{
+
+font-size:22px;
+
+margin:15px 0;
+
+}
+
+#verify{
+
+margin-top:30px;
+
+font-weight:bold;
+
+color:cyan;
+
+}
+
+#qr{
+
+margin-top:10px;
+
+font-size:14px;
+
+color:#aaa;
+
+word-break:break-word;
+
+}
+
+button{
+
+margin-top:40px;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<a href="dashboard.html" class="back">
+
+⬅ Dashboard
+
+</a>
+
+<div
+class="certificate"
+id="certificate">
+
+<h1>
+
+🏆 Certificate of Achievement
+
+</h1>
+
+<p>
+
+This certifies that
+
+</p>
+
+<h2 id="studentName">
+
+Student Name
+
+</h2>
+
+<p>
+
+has successfully completed
+
+</p>
+
+<h2 id="skillName">
+
+Skill
+
+</h2>
+
+<p>
+
+through SkillSwap Nexus.
+
+</p>
+
+<p>
+
+Issued on
+
+</p>
+
+<p id="date">
+
+Date
+
+</p>
+
+<p id="verify">
+
+Verification ID
+
+</p>
+
+<p id="qr">
+
+QR Code Data
+
+</p>
+
+</div>
+
+<div style="text-align:center;">
+
+<button onclick="downloadPDF()">
+
+📄 Download PDF
+
+</button>
+
+</div>
+
+</body>
+
+</html>
